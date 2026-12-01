@@ -1,4 +1,4 @@
-package cooperativa.estados;
+package cooperativa.credito;
 
 public class EstadoEmAnalise implements EstadoProposta {
     public String getNome() { return "EM_ANALISE"; }

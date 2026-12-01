@@ -1,4 +1,4 @@
-package cooperativa.estados;
+package cooperativa.credito;
 
 public interface EstadoProposta {
     String getNome();
